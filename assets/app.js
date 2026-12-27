@@ -285,7 +285,13 @@
   async function renderChapter(book, chapterId) {
     const idx = book.chapters.findIndex((c) => c.id === chapterId);
     if (idx === -1) {
+      state.currentBook = book;
+      state.currentChapterIndex = -1;
       els.btnToc.hidden = false;
+      els.topbarCrumb.hidden = false;
+      els.topbarCrumb.textContent = `${book.title} · 未找到章节`;
+      els.progressBar.style.width = "0%";
+      document.title = `未找到该章节 · ${book.title}`;
       populateDrawer(book, "");
       els.app.innerHTML = `
         <div class="error-state">
