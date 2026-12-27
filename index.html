@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="paper" data-font="serif" data-size="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>openNovels · 开源阅读书架</title>
+  <meta name="description" content="个人原创长篇小说开源阅读书架（CC BY-NC-ND 4.0，仅限免费阅读与原样署名分享）" />
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <div id="progress-bar" class="progress-bar" aria-hidden="true"></div>
+
+  <!-- Top Navigation Bar -->
+  <header id="topbar" class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <button id="btn-home" class="icon-btn brand-btn" title="返回书架" aria-label="返回书架">
+          <span class="brand-mark">openNovels</span>
+        </button>
+        <span id="topbar-crumb" class="topbar-crumb" hidden></span>
+      </div>
+      <div class="topbar-right">
+        <button id="btn-toc" class="icon-btn" hidden aria-label="章节目录" title="章节目录 (M)">目录</button>
+        <button id="btn-settings" class="icon-btn" aria-label="阅读设置" title="阅读设置">排版</button>
+        <a id="repo-link" class="icon-btn subtle-link" href="https://github.com/pengzuhao/openNovels" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Settings Popover -->
+  <aside id="settings-panel" class="settings-panel" hidden aria-label="阅读设置">
+    <div class="setting-row">
+      <span class="setting-label">主题</span>
+      <div class="seg-group" role="group" aria-label="切换阅读主题">
+        <button class="seg-btn" data-set-theme="paper">暖纸</button>
+        <button class="seg-btn" data-set-theme="light">素白</button>
+        <button class="seg-btn" data-set-theme="night">深夜</button>
+      </div>
+    </div>
+    <div class="setting-row">
+      <span class="setting-label">字号</span>
+      <div class="seg-group" role="group" aria-label="切换字号">
+        <button class="seg-btn" data-set-size="sm">小</button>
+        <button class="seg-btn" data-set-size="md">中</button>
+        <button class="seg-btn" data-set-size="lg">大</button>
+        <button class="seg-btn" data-set-size="xl">特大</button>
+      </div>
+    </div>
+    <div class="setting-row">
+      <span class="setting-label">字体</span>
+      <div class="seg-group" role="group" aria-label="切换字体">
+        <button class="seg-btn" data-set-font="serif">宋体</button>
+        <button class="seg-btn" data-set-font="sans">黑体</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Slide-over Chapter Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="toc-drawer" class="toc-drawer" hidden aria-label="章节目录">
+    <div class="drawer-header">
+      <div>
+        <div id="drawer-book-title" class="drawer-title"></div>
+        <div id="drawer-book-meta" class="drawer-meta"></div>
+      </div>
+      <button id="btn-close-toc" class="icon-btn" aria-label="关闭目录">关闭</button>
+    </div>
+    <nav id="drawer-list" class="drawer-list"></nav>
+  </aside>
+
+  <!-- Main Content Mount -->
+  <main id="app" class="app-main" tabindex="-1">
+    <div class="loading-state">正在加载书架…</div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>
+      本站点收录作品采用
+      <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>
+      许可协议：仅限免费阅读与原样署名分享，禁止商业用途、二次演绎及未经授权的出版或模型训练抓取。
+    </p>
+  </footer>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>
