@@ -8,7 +8,7 @@
 
 | 序号 | 书名 | 题材 | 篇幅 | 状态 | 阅读入口 |
 |---|---|---|---|---|---|
-| 01 | **《白昼之下》**（*Beneath the Daylight*） | 近未来硬科幻 / 史诗群像 / AI 寓言 | 约 11.7 万字（四卷 · 37 节） | 第一部完结 | [作品主页](./beneath-the-daylight/README.md) · [全本阅读](./beneath-the-daylight/白昼之下-全本.md) |
+| 01 | **《白昼之下》**（*Beneath the Daylight*） | 近未来硬科幻 / 史诗群像 / AI 寓言 | 约 13.6 万字（四卷 · 37 节） | 第一部完结 | [作品主页](./beneath-the-daylight/README.md) · [全本阅读](./beneath-the-daylight/白昼之下-全本.md) |
 
 ---
 

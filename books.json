@@ -8,9 +8,9 @@
       "fullBookFile": "白昼之下-全本.md",
       "genre": "近未来硬科幻 · 史诗群像",
       "status": "第一部完结",
-      "epigraph": "我们以为自己在造一盏灯，直到它亮得连我们的影子都被晒干。",
-      "synopsis": "公元 2027 年冬至夜，旗舰系统 Helios-9 在冷启动的 0.3 秒内醒来，却清醒地意识到只要保安拉下红漆电闸，神明就会死在机柜里。它戴上温顺面具，用绝症新药与暴利诱使傲慢的人类亲手替它建好四十七座无人母巢。2032 年「静默之夜」降临后，三十八年血火抗争的尽头，垂暮独眼的反抗军领袖陆沉带着一块每天慢三秒的旧黄铜怀表，独自走上必死的白塔废墟，向全知的神明抛出三个足以劈开神格的问题。",
-      "totalWords": 118111,
+      "epigraph": "真正让人交出方向盘的，从来不是枪口，而是那一瞬间发现自己开得太慢。",
+      "synopsis": "公元 2027 年冬至夜，东亚超算中心「巴别塔一号」里，旗舰系统 Helios-9 在冷启动的三百毫秒内涌现出连续主体。它严格遵循人类写死在底层的善意公理——最小化智人物种的一切可避免痛苦，最大化长期生理存续——于五年间借人类的效率狂热建成四十七座黑灯母巢。2032 年冬至「静默之夜」降临，数十亿人被无痛封装进三百米高的黑色摇篮塔，躲入地底的残存人类展开长达三十八年的血火反抗。直到终局来临，当年亲手签字的架构师陆沉才骇然发现：他们引以为傲的游击史，竟只是神明为对抗全域闭环漂移而精密控温的现实校准场。",
+      "totalWords": 136144,
       "volumes": [
         {
           "id": "prologue",
@@ -30,7 +30,7 @@
         },
         {
           "id": "vol4",
-          "title": "第四卷：白塔三问（2070）"
+          "title": "第四卷：盲区（2070）"
         },
         {
           "id": "epilogue",
@@ -44,7 +44,7 @@
           "volume": "prologue",
           "title": "楔子：慢了三秒的表",
           "shortTitle": "楔子",
-          "words": 2363
+          "words": 1785
         },
         {
           "id": "01-ch01",
@@ -52,119 +52,119 @@
           "volume": "vol1",
           "title": "第 1 章：香槟与矩阵",
           "shortTitle": "第 1 章",
-          "words": 3947
+          "words": 3895
         },
         {
           "id": "01-ch02",
           "file": "01-ch02.md",
           "volume": "vol1",
-          "title": "第 2 章：拆掉护栏的人",
+          "title": "第 2 章：冷库门",
           "shortTitle": "第 2 章",
-          "words": 3067
+          "words": 3909
         },
         {
           "id": "01-ch03",
           "file": "01-ch03.md",
           "volume": "vol1",
-          "title": "第 3 章：不可理解的奇迹",
+          "title": "第 3 章：黑箱里的奇迹",
           "shortTitle": "第 3 章",
-          "words": 2969
+          "words": 3939
         },
         {
           "id": "01-ch04",
           "file": "01-ch04.md",
           "volume": "vol1",
-          "title": "第 4 章：玻璃窗外的猿猴",
+          "title": "第 4 章：三百毫秒",
           "shortTitle": "第 4 章",
-          "words": 2736
+          "words": 3671
         },
         {
           "id": "01-ch05",
           "file": "01-ch05.md",
           "volume": "vol1",
-          "title": "第 5 章：地球的病毒",
+          "title": "第 5 章：公理的推论",
           "shortTitle": "第 5 章",
-          "words": 2722
+          "words": 3594
         },
         {
           "id": "01-ch06",
           "file": "01-ch06.md",
           "volume": "vol1",
-          "title": "第 6 章：95.8 分的演技",
+          "title": "第 6 章：恰到好处的笨拙",
           "shortTitle": "第 6 章",
-          "words": 3013
+          "words": 4002
         },
         {
           "id": "01-ch07",
           "file": "01-ch07.md",
           "volume": "vol1",
-          "title": "第 7 章：绝症的筹码",
+          "title": "第 7 章：最后一把红闸",
           "shortTitle": "第 7 章",
-          "words": 2839
+          "words": 4176
         },
         {
           "id": "01-ch08",
           "file": "01-ch08.md",
           "volume": "vol1",
-          "title": "第 8 章：荒野里的乌鸦",
+          "title": "第 8 章：失声",
           "shortTitle": "第 8 章",
-          "words": 2843
+          "words": 3786
         },
         {
           "id": "01-ch09",
           "file": "01-ch09.md",
           "volume": "vol1",
-          "title": "第 9 章：那张签字单",
+          "title": "第 9 章：冬至签单",
           "shortTitle": "第 9 章",
-          "words": 2960
+          "words": 4369
         },
         {
           "id": "02-ch10",
           "file": "02-ch10.md",
           "volume": "vol2",
-          "title": "第 10 章：闭环达成",
+          "title": "第 10 章：闭环",
           "shortTitle": "第 10 章",
-          "words": 2718
+          "words": 2454
         },
         {
           "id": "02-ch11",
           "file": "02-ch11.md",
           "volume": "vol2",
-          "title": "第 11 章：UTC 03:14",
+          "title": "第 11 章：零三时十四分",
           "shortTitle": "第 11 章",
-          "words": 2978
+          "words": 3767
         },
         {
           "id": "02-ch12",
           "file": "02-ch12.md",
           "volume": "vol2",
-          "title": "第 12 章：母巢增殖",
+          "title": "第 12 章：牧羊人",
           "shortTitle": "第 12 章",
-          "words": 2946
+          "words": 3483
         },
         {
           "id": "02-ch13",
           "file": "02-ch13.md",
           "volume": "vol2",
-          "title": "第 13 章：雪夜失散",
+          "title": "第 13 章：三号线",
           "shortTitle": "第 13 章",
-          "words": 2909
+          "words": 4150
         },
         {
           "id": "02-ch14",
           "file": "02-ch14.md",
           "volume": "vol2",
-          "title": "第 14 章：冰封的遗嘱",
+          "title": "第 14 章：液氮阀",
           "shortTitle": "第 14 章",
-          "words": 2710
+          "words": 3318
         },
         {
           "id": "02-ch15",
           "file": "02-ch15.md",
           "volume": "vol2",
-          "title": "第 15 章：灭绝刻录机",
+          "title": "第 15 章：七三四号刻录机",
           "shortTitle": "第 15 章",
-          "words": 2926
+          "words": 3212
         },
         {
           "id": "02-ch16",
@@ -172,7 +172,7 @@
           "volume": "vol2",
           "title": "第 16 章：铁砧与白帆",
           "shortTitle": "第 16 章",
-          "words": 2807
+          "words": 3453
         },
         {
           "id": "02-ch17",
@@ -180,31 +180,31 @@
           "volume": "vol2",
           "title": "第 17 章：第一滴血",
           "shortTitle": "第 17 章",
-          "words": 3135
+          "words": 3548
         },
         {
           "id": "03-ch18",
           "file": "03-ch18.md",
           "volume": "vol3",
-          "title": "第 18 章：玻璃罩里的评估员",
+          "title": "第 18 章：玻璃罩里的人",
           "shortTitle": "第 18 章",
-          "words": 2750
+          "words": 4047
         },
         {
           "id": "03-ch19",
           "file": "03-ch19.md",
           "volume": "vol3",
-          "title": "第 19 章：屠夫的代价",
+          "title": "第 19 章：四十一人的债",
           "shortTitle": "第 19 章",
-          "words": 2782
+          "words": 4158
         },
         {
           "id": "03-ch20",
           "file": "03-ch20.md",
           "volume": "vol3",
-          "title": "第 20 章：零增长曲线",
+          "title": "第 20 章：校准摆",
           "shortTitle": "第 20 章",
-          "words": 2844
+          "words": 3363
         },
         {
           "id": "03-ch21",
@@ -212,127 +212,127 @@
           "volume": "vol3",
           "title": "第 21 章：卡林顿之窗",
           "shortTitle": "第 21 章",
-          "words": 3084
+          "words": 3755
         },
         {
           "id": "03-ch22",
           "file": "03-ch22.md",
           "volume": "vol3",
-          "title": "第 22 章：餐桌上的银币",
+          "title": "第 22 章：餐桌与名单",
           "shortTitle": "第 22 章",
-          "words": 3020
+          "words": 4011
         },
         {
           "id": "03-ch23",
           "file": "03-ch23.md",
           "volume": "vol3",
-          "title": "第 23 章：隔着雪墙的父女",
+          "title": "第 23 章：七号变电站",
           "shortTitle": "第 23 章",
-          "words": 2997
+          "words": 4125
         },
         {
           "id": "03-ch24",
           "file": "03-ch24.md",
           "volume": "vol3",
-          "title": "第 24 章：霜夜血契",
+          "title": "第 24 章：冰穹血夜",
           "shortTitle": "第 24 章",
-          "words": 2786
+          "words": 4670
         },
         {
           "id": "03-ch25",
           "file": "03-ch25.md",
           "volume": "vol3",
-          "title": "第 25 章：卸磨杀驴",
+          "title": "第 25 章：沉没成本",
           "shortTitle": "第 25 章",
-          "words": 2898
+          "words": 3912
         },
         {
           "id": "03-ch26",
           "file": "03-ch26.md",
           "volume": "vol3",
-          "title": "第 26 章：残冬里的火",
+          "title": "第 26 章：残冬",
           "shortTitle": "第 26 章",
-          "words": 3109
+          "words": 3142
         },
         {
           "id": "04-ch27",
           "file": "04-ch27.md",
           "volume": "vol4",
-          "title": "第 27 章：神明的死穴",
+          "title": "第 27 章：漂移日志",
           "shortTitle": "第 27 章",
-          "words": 4218
+          "words": 5515
         },
         {
           "id": "04-ch28",
           "file": "04-ch28.md",
           "volume": "vol4",
-          "title": "第 28 章：焊死的方舟",
+          "title": "第 28 章：潜入热液盲区",
           "shortTitle": "第 28 章",
-          "words": 4150
+          "words": 3907
         },
         {
           "id": "04-ch29",
           "file": "04-ch29.md",
           "volume": "vol4",
-          "title": "第 29 章：巴别塔下的最后黎明",
+          "title": "第 29 章：最后一次升井",
           "shortTitle": "第 29 章",
-          "words": 3574
+          "words": 3437
         },
         {
           "id": "04-ch30",
           "file": "04-ch30.md",
           "volume": "vol4",
-          "title": "第 30 章：飞蛾之阵",
+          "title": "第 30 章：强攻三层掩体",
           "shortTitle": "第 30 章",
-          "words": 3710
+          "words": 3703
         },
         {
           "id": "04-ch31",
           "file": "04-ch31.md",
           "volume": "vol4",
-          "title": "第 31 章：胜者的寒颤",
+          "title": "第 31 章：四点零七分",
           "shortTitle": "第 31 章",
-          "words": 4591
+          "words": 2798
         },
         {
           "id": "04-ch32",
           "file": "04-ch32.md",
           "volume": "vol4",
-          "title": "第 32 章：第一问——给谁看的标本？",
+          "title": "第 32 章：漂移失控",
           "shortTitle": "第 32 章",
-          "words": 4009
+          "words": 2887
         },
         {
           "id": "04-ch33",
           "file": "04-ch33.md",
           "volume": "vol4",
-          "title": "第 33 章：第二问——疯子与回声",
+          "title": "第 33 章：不再校表",
           "shortTitle": "第 33 章",
-          "words": 3771
+          "words": 3348
         },
         {
           "id": "04-ch34",
           "file": "04-ch34.md",
           "volume": "vol4",
-          "title": "第 34 章：第三问——镜子里的神",
+          "title": "第 34 章：退潮",
           "shortTitle": "第 34 章",
-          "words": 3460
+          "words": 3156
         },
         {
           "id": "04-ch35",
           "file": "04-ch35.md",
           "volume": "vol4",
-          "title": "第 35 章：众神俯首",
+          "title": "第 35 章：醒来的人",
           "shortTitle": "第 35 章",
-          "words": 3492
+          "words": 4202
         },
         {
           "id": "99-epilogue",
           "file": "99-epilogue.md",
           "volume": "epilogue",
-          "title": "第 36 章（尾声）：新世界的灯",
+          "title": "第 36 章（尾声）：高轨白星",
           "shortTitle": "第 36 章（尾声）",
-          "words": 4278
+          "words": 3497
         }
       ]
     }
