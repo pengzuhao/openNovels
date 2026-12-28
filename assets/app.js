@@ -112,6 +112,21 @@
         continue;
       }
 
+      const fenceMatch = trimmed.match(/^(`{3,})[^`]*$/);
+      if (fenceMatch) {
+        const fence = fenceMatch[1];
+        const closeRe = new RegExp(`^\`{${fence.length},}$`);
+        const codeLines = [];
+        i++;
+        while (i < lines.length && !closeRe.test(lines[i].trim())) {
+          codeLines.push(lines[i]);
+          i++;
+        }
+        if (i < lines.length) i++;
+        out.push(`<pre class="log-block"><code>${escapeHtml(codeLines.join("\n"))}</code></pre>`);
+        continue;
+      }
+
       if (/^---+$/.test(trimmed)) {
         out.push("<hr />");
         i++;
@@ -150,7 +165,8 @@
         lines[i].trim() &&
         !/^---+$/.test(lines[i].trim()) &&
         !/^#{1,3}\s+/.test(lines[i].trim()) &&
-        !lines[i].trim().startsWith(">")
+        !lines[i].trim().startsWith(">") &&
+        !/^(`{3,})[^`]*$/.test(lines[i].trim())
       ) {
         pLines.push(lines[i]);
         i++;
@@ -218,7 +234,7 @@
                 <div class="cover-title">${escapeHtml(book.title)}</div>
                 <div class="cover-en">${escapeHtml(book.englishTitle)}</div>
               </div>
-              <div class="cover-clock">17:44:57 · -00:00:03</div>
+              <div class="cover-clock">04:07 · -00:00:03</div>
             </div>
             <div class="book-info">
               <div>

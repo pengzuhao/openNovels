@@ -12,6 +12,9 @@
   --accent: #8c5a32;
   --accent-soft: rgba(140, 90, 50, 0.1);
   --code-bg: rgba(39, 34, 29, 0.06);
+  --log-bg: #ebe3d3;
+  --log-border: rgba(140, 90, 50, 0.22);
+  --log-text: #2c2620;
   --shadow: 0 12px 32px rgba(28, 22, 16, 0.08);
 
   --font-serif: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "NSimSun", Georgia, serif;
@@ -34,6 +37,9 @@
   --accent: #7a4b25;
   --accent-soft: rgba(122, 75, 37, 0.08);
   --code-bg: rgba(28, 29, 31, 0.05);
+  --log-bg: #f4f5f7;
+  --log-border: rgba(28, 29, 31, 0.14);
+  --log-text: #1f2328;
   --shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
 }
 
@@ -47,6 +53,9 @@
   --accent: #cfa46a;
   --accent-soft: rgba(207, 164, 106, 0.12);
   --code-bg: rgba(255, 255, 255, 0.06);
+  --log-bg: #171b22;
+  --log-border: rgba(207, 164, 106, 0.24);
+  --log-text: #d6d2c9;
   --shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
 }
 
@@ -649,6 +658,35 @@ a:hover { text-decoration: underline; }
   border-radius: 4px;
 }
 
+.reader-article pre.log-block {
+  margin: 1.5em 0;
+  padding: 1em 1.25em;
+  background: var(--log-bg);
+  border: 1px solid var(--log-border);
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  font-family: var(--font-mono);
+  font-size: 0.78em;
+  line-height: 1.65;
+  letter-spacing: 0.01em;
+  color: var(--log-text);
+  white-space: pre;
+  tab-size: 2;
+  word-break: normal;
+}
+
+.reader-article pre.log-block code {
+  display: block;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
 .reader-article strong {
   font-weight: 700;
 }
@@ -721,6 +759,10 @@ a:hover { text-decoration: underline; }
     margin: 0 auto;
   }
   .reader-wrap { padding: 28px 18px 64px; }
+  .reader-article pre.log-block {
+    padding: 0.85em 1em;
+    font-size: 0.74em;
+  }
   .reader-nav {
     grid-template-columns: 1fr 1fr;
   }
