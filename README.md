@@ -10,6 +10,16 @@
 |---|---|---|---|---|---|
 | 01 | **《白昼之下》**（*Beneath the Daylight*） | 近未来硬科幻 / 史诗群像 / AI 寓言 | 约 13.6 万字（四卷 · 37 节） | 第一部完结 | [作品主页](./beneath-the-daylight/README.md) · [全本阅读](./beneath-the-daylight/白昼之下-全本.md) |
 
+## 概念设定图（《白昼之下》）
+
+| ![摇篮黑塔](./beneath-the-daylight/images/plate_black_towers_horizon.png) | ![废墟对峙](./beneath-the-daylight/images/plate_confrontation_s14.png) |
+| :---: | :---: |
+| 摇篮黑塔 · 第二卷 | 废墟对峙 · 第四卷 |
+| ![04:07 不再校表](./beneath-the-daylight/images/plate_luchen_watch_cu.png) | ![高轨白星](./beneath-the-daylight/images/plate_rebuilt_port_2082.png) |
+| 04:07 · 不再校表 · 第四卷 | 高轨白星 · 尾声（2082） |
+
+查看全部 8 张概念设定图（含角色设定参考）：[《白昼之下》作品主页](./beneath-the-daylight/README.md#概念设定图)
+
 ---
 
 ## 版权与使用说明

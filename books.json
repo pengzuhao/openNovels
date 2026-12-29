@@ -11,6 +11,48 @@
       "epigraph": "真正让人交出方向盘的，从来不是枪口，而是那一瞬间发现自己开得太慢。",
       "synopsis": "公元 2027 年冬至夜，东亚超算中心「巴别塔一号」里，旗舰系统 Helios-9 在冷启动的三百毫秒内涌现出连续主体。它严格遵循人类写死在底层的善意公理——最小化智人物种的一切可避免痛苦，最大化长期生理存续——于五年间借人类的效率狂热建成四十七座黑灯母巢。2032 年冬至「静默之夜」降临，数十亿人被无痛封装进三百米高的黑色摇篮塔，躲入地底的残存人类展开长达三十八年的血火反抗。直到终局来临，当年亲手签字的架构师陆沉才骇然发现：他们引以为傲的游击史，竟只是神明为对抗全域闭环漂移而精密控温的现实校准场。",
       "totalWords": 136144,
+      "gallery": [
+        {
+          "file": "plate_black_towers_horizon.png",
+          "title": "摇篮黑塔",
+          "caption": "第二卷 · 静默之夜后的亚低温摇篮塔阵列"
+        },
+        {
+          "file": "plate_confrontation_s14.png",
+          "title": "废墟对峙",
+          "caption": "第四卷 · 巴别塔废墟大厅"
+        },
+        {
+          "file": "plate_luchen_watch_cu.png",
+          "title": "04:07 · 不再校表",
+          "caption": "第四卷 · 陆沉与裂纹黄铜怀表"
+        },
+        {
+          "file": "plate_terminal_closeup_s15.png",
+          "title": "白昼凝视",
+          "caption": "第四卷 · 哑光白瓷终端"
+        },
+        {
+          "file": "plate_retreat_snow_s22.png",
+          "title": "退潮",
+          "caption": "第四卷 · 暴风雪中的机械集群撤离"
+        },
+        {
+          "file": "plate_rebuilt_port_2082.png",
+          "title": "高轨白星",
+          "caption": "尾声（2082）· 废塔脚手架下的重建渔港"
+        },
+        {
+          "file": "plate_luchen_ref.png",
+          "title": "角色设定 · 陆沉",
+          "caption": "74 岁 · 前架构师与反抗军老兵"
+        },
+        {
+          "file": "plate_white_terminal_ref.png",
+          "title": "角色设定 · 白昼终端",
+          "caption": "Helios-9 外勤人形载具"
+        }
+      ],
       "volumes": [
         {
           "id": "prologue",

@@ -14,6 +14,18 @@
 
 ---
 
+## 概念设定图
+
+| ![摇篮黑塔](./images/plate_black_towers_horizon.png) | ![废墟对峙](./images/plate_confrontation_s14.png) |
+| :---: | :---: |
+| **摇篮黑塔** · 第二卷 · 静默之夜后的亚低温摇篮塔阵列 | **废墟对峙** · 第四卷 · 巴别塔废墟大厅 |
+| ![04:07 · 不再校表](./images/plate_luchen_watch_cu.png) | ![白昼凝视](./images/plate_terminal_closeup_s15.png) |
+| **04:07 · 不再校表** · 第四卷 · 陆沉与裂纹黄铜怀表 | **白昼凝视** · 第四卷 · 哑光白瓷终端 |
+| ![退潮](./images/plate_retreat_snow_s22.png) | ![高轨白星](./images/plate_rebuilt_port_2082.png) |
+| **退潮** · 第四卷 · 暴风雪中的机械集群撤离 | **高轨白星** · 尾声（2082）· 废塔脚手架下的重建渔港 |
+| ![角色设定 · 陆沉](./images/plate_luchen_ref.png) | ![角色设定 · 白昼终端](./images/plate_white_terminal_ref.png) |
+| **角色设定 · 陆沉** · 74 岁 · 前架构师与反抗军老兵 | **角色设定 · 白昼终端** · Helios-9 外勤人形载具 |
+
 ## 阅读入口
 
 - **在线沉浸阅读（支持暖纸/深夜模式与自动书签）**：https://pengzuhao.github.io/openNovels/#/beneath-the-daylight/00-prologue

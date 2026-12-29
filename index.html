@@ -83,6 +83,26 @@
     </p>
   </footer>
 
+  <!-- Image Lightbox Modal -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="概念设定图预览">
+    <div id="lightbox-backdrop" class="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <button id="lightbox-close" type="button" class="lightbox-btn lightbox-close" aria-label="关闭预览">关闭</button>
+      <button id="lightbox-prev" type="button" class="lightbox-btn lightbox-nav lightbox-prev" aria-label="上一张">‹</button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="" alt="" />
+        <figcaption class="lightbox-info">
+          <div class="lightbox-text">
+            <div id="lightbox-title" class="lightbox-title"></div>
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+          </div>
+          <div id="lightbox-counter" class="lightbox-counter"></div>
+        </figcaption>
+      </figure>
+      <button id="lightbox-next" type="button" class="lightbox-btn lightbox-nav lightbox-next" aria-label="下一张">›</button>
+    </div>
+  </div>
+
   <script src="./assets/app.js"></script>
 </body>
 </html>

@@ -12,6 +12,8 @@
     catalog: null,
     currentBook: null,
     currentChapterIndex: -1,
+    lightboxItems: [],
+    lightboxIndex: -1,
     prefs: { theme: "paper", size: "md", font: "serif" },
     progress: {},
   };
@@ -30,6 +32,15 @@
     drawerMeta: document.getElementById("drawer-book-meta"),
     drawerList: document.getElementById("drawer-list"),
     btnCloseToc: document.getElementById("btn-close-toc"),
+    lightbox: document.getElementById("lightbox"),
+    lightboxBackdrop: document.getElementById("lightbox-backdrop"),
+    lightboxClose: document.getElementById("lightbox-close"),
+    lightboxPrev: document.getElementById("lightbox-prev"),
+    lightboxNext: document.getElementById("lightbox-next"),
+    lightboxImg: document.getElementById("lightbox-img"),
+    lightboxTitle: document.getElementById("lightbox-title"),
+    lightboxCaption: document.getElementById("lightbox-caption"),
+    lightboxCounter: document.getElementById("lightbox-counter"),
   };
 
   function loadStorage() {
@@ -226,6 +237,30 @@
           })
           .join("");
 
+        const galleryHtml =
+          book.gallery && book.gallery.length
+            ? `
+          <section class="shelf-gallery">
+            <h2 class="shelf-toc-title">概念设定图</h2>
+            <div class="gallery-grid">
+              ${book.gallery
+                .map(
+                  (item, idx) => `
+                  <button type="button" class="gallery-card" data-book-id="${escapeHtml(book.id)}" data-gallery-idx="${idx}" aria-label="查看大图：${escapeHtml(item.title)}">
+                    <div class="gallery-frame">
+                      <img src="./${book.path}/images/${encodeURIComponent(item.file)}" alt="${escapeHtml(item.title)}" loading="lazy" />
+                    </div>
+                    <div class="gallery-meta">
+                      <span class="gallery-title">${escapeHtml(item.title)}</span>
+                      <span class="gallery-caption">${escapeHtml(item.caption)}</span>
+                    </div>
+                  </button>`
+                )
+                .join("")}
+            </div>
+          </section>`
+            : "";
+
         return `
           <section class="book-card">
             <div class="book-cover">
@@ -249,6 +284,7 @@
               </div>
             </div>
           </section>
+          ${galleryHtml}
           <section class="shelf-toc">
             <h2 class="shelf-toc-title">全书目录</h2>
             ${volumesHtml}
@@ -266,7 +302,60 @@
         ${booksHtml}
       </div>`;
 
+    els.app.querySelectorAll(".gallery-card").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const book = state.catalog.books.find((b) => b.id === btn.dataset.bookId);
+        if (!book || !book.gallery) return;
+        const items = book.gallery.map((g) => ({
+          src: `./${book.path}/images/${encodeURIComponent(g.file)}`,
+          title: g.title,
+          caption: g.caption,
+        }));
+        openLightbox(items, Number(btn.dataset.galleryIdx) || 0);
+      });
+    });
+
     window.scrollTo({ top: 0, behavior: "instant" });
+  }
+
+  function renderLightbox() {
+    if (!state.lightboxItems.length || state.lightboxIndex < 0) return;
+    const item = state.lightboxItems[state.lightboxIndex];
+    els.lightboxImg.src = item.src;
+    els.lightboxImg.alt = item.title;
+    els.lightboxTitle.textContent = item.title;
+    els.lightboxCaption.textContent = item.caption;
+    els.lightboxCounter.textContent = `${state.lightboxIndex + 1} / ${state.lightboxItems.length}`;
+    const multi = state.lightboxItems.length > 1;
+    els.lightboxPrev.hidden = !multi;
+    els.lightboxNext.hidden = !multi;
+  }
+
+  function openLightbox(items, index) {
+    state.lightboxItems = items;
+    state.lightboxIndex = index;
+    els.settingsPanel.hidden = true;
+    closeDrawer();
+    renderLightbox();
+    els.lightbox.hidden = false;
+    document.body.style.overflow = "hidden";
+    els.lightboxClose.focus();
+  }
+
+  function closeLightbox() {
+    if (els.lightbox.hidden) return;
+    els.lightbox.hidden = true;
+    els.lightboxImg.src = "";
+    state.lightboxItems = [];
+    state.lightboxIndex = -1;
+    document.body.style.overflow = "";
+  }
+
+  function stepLightbox(delta) {
+    const len = state.lightboxItems.length;
+    if (!len) return;
+    state.lightboxIndex = (state.lightboxIndex + delta + len) % len;
+    renderLightbox();
   }
 
   function populateDrawer(book, activeId) {
@@ -419,6 +508,7 @@
 
   function route() {
     closeDrawer();
+    closeLightbox();
     els.settingsPanel.hidden = true;
     if (!state.catalog) return;
 
@@ -445,6 +535,10 @@
     els.btnToc.addEventListener("click", openDrawer);
     els.btnCloseToc.addEventListener("click", closeDrawer);
     els.drawerBackdrop.addEventListener("click", closeDrawer);
+    els.lightboxBackdrop.addEventListener("click", closeLightbox);
+    els.lightboxClose.addEventListener("click", closeLightbox);
+    els.lightboxPrev.addEventListener("click", () => stepLightbox(-1));
+    els.lightboxNext.addEventListener("click", () => stepLightbox(1));
 
     els.btnSettings.addEventListener("click", (e) => {
       e.stopPropagation();
@@ -484,6 +578,12 @@
 
     document.addEventListener("keydown", (e) => {
       if (e.target && ["INPUT", "TEXTAREA"].includes(e.target.tagName)) return;
+      if (!els.lightbox.hidden) {
+        if (e.key === "Escape") closeLightbox();
+        else if (e.key === "ArrowLeft") stepLightbox(-1);
+        else if (e.key === "ArrowRight") stepLightbox(1);
+        return;
+      }
       if (e.key === "Escape") {
         closeDrawer();
         els.settingsPanel.hidden = true;
